@@ -1,2 +1,2 @@
 The wireframes can be found 
-[here.](https://github.com/ViktorGrev/Fairpay/files/12945404/SoftwareVisionDocumentTeam3.pdf)
+[here.](uploads/71a8be8723b85a697f2bd10e6d8c884c/Wireframe_FairPay.pdf)
