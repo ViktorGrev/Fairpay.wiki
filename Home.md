@@ -1,4 +1,3 @@
-# Home
 * [Vision document](Vision document)
 * [Requirements](Requirements)
 * [System](system)
