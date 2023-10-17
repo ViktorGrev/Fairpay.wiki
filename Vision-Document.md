@@ -1,0 +1,1 @@
+The vision document can be found [here.](uploads/27c0d3bdd80fd98299ae9e0e48042c43/SoftwareVisionDocumentTeam3.pdf)
